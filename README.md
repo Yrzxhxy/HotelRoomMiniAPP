@@ -38,8 +38,6 @@ miniApp/
 
 ## 界面预览
 
-> 提示：请在 `miniApp/` 下创建 `screenshots/` 目录并放入对应图片。
-
 | 首页概览 | 数据统计 | 客房管理 |
 | :---: | :---: | :---: |
 | ![首页](screenshots/home.png) | ![统计](screenshots/stats.png) | ![客房](screenshots/rooms.png) |
