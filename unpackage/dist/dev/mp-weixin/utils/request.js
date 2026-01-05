@@ -14,9 +14,18 @@ const request = (options) => {
         if (res.statusCode >= 200 && res.statusCode < 300) {
           resolve(res.data);
         } else {
+          let errorMsg = "请求失败";
+          if (res.data && res.data.detail) {
+            if (Array.isArray(res.data.detail)) {
+              errorMsg = res.data.detail.map((err) => err.msg).join(", ");
+            } else {
+              errorMsg = res.data.detail;
+            }
+          }
           common_vendor.index.showToast({
-            title: res.data.detail || "请求失败",
-            icon: "none"
+            title: errorMsg,
+            icon: "none",
+            duration: 2e3
           });
           reject(res);
         }

@@ -36,6 +36,18 @@ const _sfc_main = {
         common_vendor.index.showToast({ title: "请填写必填项", icon: "none" });
         return;
       }
+      const idCardReg = /^\d{17}[\dXx]$/;
+      if (!idCardReg.test(form.value.idCard)) {
+        common_vendor.index.showToast({ title: "身份证格式错误", icon: "none" });
+        return;
+      }
+      if (form.value.phoneNum) {
+        const phoneReg = /^1[3-9]\d{9}$/;
+        if (!phoneReg.test(form.value.phoneNum)) {
+          common_vendor.index.showToast({ title: "手机号格式错误", icon: "none" });
+          return;
+        }
+      }
       const submitData = {
         ...form.value,
         stayDays: parseInt(form.value.stayDays) || 0,
@@ -51,11 +63,12 @@ const _sfc_main = {
           data: submitData
         });
         common_vendor.index.showToast({ title: "办理成功" });
+        common_vendor.index.$emit("refreshStats");
         setTimeout(() => {
           common_vendor.index.navigateBack();
         }, 1500);
       } catch (e) {
-        common_vendor.index.__f__("error", "at pages/business/checkin.vue:137", e);
+        common_vendor.index.__f__("error", "at pages/business/checkin.vue:157", "办理入住失败:", e);
       }
     };
     common_vendor.onMounted(() => {

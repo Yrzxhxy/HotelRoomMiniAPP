@@ -68,9 +68,10 @@ const _sfc_main = {
                 method: "POST"
               });
               common_vendor.index.showToast({ title: "退房成功" });
+              common_vendor.index.$emit("refreshStats");
               fetchGuests();
             } catch (e) {
-              common_vendor.index.__f__("error", "at pages/business/list.vue:177", e);
+              common_vendor.index.__f__("error", "at pages/business/list.vue:179", e);
             }
           }
         }
@@ -81,6 +82,10 @@ const _sfc_main = {
     };
     common_vendor.onMounted(() => {
       fetchGuests();
+      common_vendor.index.$on("refreshStats", fetchGuests);
+    });
+    common_vendor.onUnmounted(() => {
+      common_vendor.index.$off("refreshStats", fetchGuests);
     });
     return (_ctx, _cache) => {
       return common_vendor.e({

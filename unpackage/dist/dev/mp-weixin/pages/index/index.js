@@ -19,7 +19,7 @@ const _sfc_main = {
           occupancyRate.value = total > 0 ? Math.round(occupied / total * 100) : 0;
         }
       } catch (e) {
-        common_vendor.index.__f__("error", "at pages/index/index.vue:84", "获取统计数据失败:", e);
+        common_vendor.index.__f__("error", "at pages/index/index.vue:86", "获取统计数据失败:", e);
       }
     };
     const navigateTo = (url) => {
@@ -27,9 +27,17 @@ const _sfc_main = {
         url
       });
     };
+    common_vendor.onLoad(() => {
+      common_vendor.index.$on("refreshStats", () => {
+        common_vendor.index.__f__("log", "at pages/index/index.vue:99", "收到刷新指令，更新概览数据");
+        fetchStats();
+      });
+    });
     common_vendor.onShow(() => {
-      common_vendor.index.__f__("log", "at pages/index/index.vue:95", "index onShow");
       fetchStats();
+    });
+    common_vendor.onUnmounted(() => {
+      common_vendor.index.$off("refreshStats");
     });
     return (_ctx, _cache) => {
       return {
