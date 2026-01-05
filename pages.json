@@ -1,0 +1,53 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/rooms/list",
+			"style": {
+				"navigationBarTitleText": "客房管理"
+			}
+		},
+		{
+			"path": "pages/business/list",
+			"style": {
+				"navigationBarTitleText": "入住管理"
+			}
+		},
+		{
+			"path": "pages/guests/list",
+			"style": {
+				"navigationBarTitleText": "宾客管理"
+			}
+		},
+		{
+			"path": "pages/business/checkin",
+			"style": {
+				"navigationBarTitleText": "办理入住"
+			}
+		},
+		{
+			"path": "pages/rooms/edit",
+			"style": {
+				"navigationBarTitleText": "编辑客房"
+			}
+		},
+		{
+			"path": "pages/statistics/index",
+			"style": {
+				"navigationBarTitleText": "数据统计"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "酒店管理系统",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}

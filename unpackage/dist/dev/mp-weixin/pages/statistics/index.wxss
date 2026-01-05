@@ -1,0 +1,165 @@
+
+.container.data-v-6e199430 {
+  padding: 30rpx;
+  background-color: #f0f2f9;
+  min-height: 100vh;
+}
+
+/* 顶部选项卡样式 */
+.tabs.data-v-6e199430 {
+  display: flex;
+  background-color: #fff;
+  border-radius: 24rpx;
+  margin-bottom: 40rpx;
+  padding: 10rpx;
+  box-shadow: 0 8rpx 20rpx rgba(162, 155, 254, 0.15);
+}
+.tab-item.data-v-6e199430 {
+  flex: 1;
+  text-align: center;
+  padding: 20rpx 0;
+  font-size: 28rpx;
+  color: #a29bfe;
+  border-radius: 18rpx;
+  transition: all 0.3s ease;
+}
+.tab-item.active.data-v-6e199430 {
+  background: linear-gradient(135deg, #a29bfe, #6c5ce7);
+  color: #fff;
+  font-weight: bold;
+  box-shadow: 0 4rpx 12rpx rgba(108, 92, 231, 0.3);
+}
+.stat-section.data-v-6e199430 {
+  animation: fadeIn-6e199430 0.4s ease-out;
+}
+@keyframes fadeIn-6e199430 {
+from { opacity: 0; transform: translateY(20rpx);
+}
+to { opacity: 1; transform: translateY(0);
+}
+}
+
+/* 选择器组样式 */
+.date-picker-group.data-v-6e199430, .year-picker-group.data-v-6e199430 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  padding: 24rpx 30rpx;
+  border-radius: 24rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 4rpx 15rpx rgba(0, 0, 0, 0.03);
+}
+.picker-btn.data-v-6e199430 {
+  font-size: 26rpx;
+  color: #6c5ce7;
+  padding: 12rpx 24rpx;
+  background-color: #f3f0ff;
+  border-radius: 12rpx;
+  border: 1rpx solid rgba(162, 155, 254, 0.2);
+}
+.separator.data-v-6e199430 {
+  margin: 0 15rpx;
+  color: #a29bfe;
+  font-size: 24rpx;
+}
+.btn-search.data-v-6e199430 {
+  background: linear-gradient(135deg, #a29bfe, #6c5ce7);
+  color: #fff;
+  margin: 0;
+  padding: 0 30rpx;
+  height: 64rpx;
+  line-height: 64rpx;
+  border-radius: 12rpx;
+  font-size: 26rpx;
+  box-shadow: 0 4rpx 10rpx rgba(108, 92, 231, 0.2);
+}
+
+/* 数据卡片样式 */
+.chart-card.data-v-6e199430 {
+  background-color: #fff;
+  border-radius: 24rpx;
+  padding: 30rpx;
+  box-shadow: 0 8rpx 25rpx rgba(0, 0, 0, 0.04);
+}
+.table-header.data-v-6e199430 {
+  display: flex;
+  padding: 20rpx 0;
+  border-bottom: 2rpx solid #f0f2f9;
+  margin-bottom: 10rpx;
+}
+.th.data-v-6e199430 {
+  flex: 1;
+  text-align: center;
+  font-size: 24rpx;
+  font-weight: bold;
+  color: #6c5ce7;
+  text-transform: uppercase;
+  letter-spacing: 1rpx;
+}
+.table-row.data-v-6e199430 {
+  display: flex;
+  padding: 28rpx 0;
+  border-bottom: 1rpx solid #f8f9ff;
+  align-items: center;
+}
+.table-row.data-v-6e199430:last-child {
+  border-bottom: none;
+}
+.td.data-v-6e199430 {
+  flex: 1;
+  text-align: center;
+  font-size: 26rpx;
+  color: #4a4a4a;
+}
+.flex2.data-v-6e199430 { flex: 2;
+}
+.highlight.data-v-6e199430 {
+  color: #6c5ce7;
+  font-weight: bold;
+  font-family: 'Arial';
+}
+.empty-tip.data-v-6e199430 {
+  text-align: center;
+  padding: 80rpx 0;
+  color: #a29bfe;
+  font-size: 26rpx;
+}
+
+/* 收入汇总卡片 */
+.revenue-summary.data-v-6e199430 {
+  margin-bottom: 30rpx;
+}
+.total-box.data-v-6e199430 {
+  background: linear-gradient(135deg, #a29bfe, #6c5ce7);
+  padding: 50rpx;
+  border-radius: 30rpx;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 10rpx 30rpx rgba(108, 92, 231, 0.35);
+  position: relative;
+  overflow: hidden;
+}
+.total-box.data-v-6e199430::before {
+  content: '';
+  position: absolute;
+  top: -50rpx;
+  right: -50rpx;
+  width: 200rpx;
+  height: 200rpx;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+}
+.total-label.data-v-6e199430 {
+  font-size: 26rpx;
+  opacity: 0.85;
+  margin-bottom: 15rpx;
+  letter-spacing: 2rpx;
+}
+.total-value.data-v-6e199430 {
+  font-size: 56rpx;
+  font-weight: bold;
+  text-shadow: 0 2rpx 4rpx rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,204 @@
+
+.container.data-v-ea20e64d {
+  padding: 30rpx;
+  background-color: #f0f2f9;
+  min-height: 100vh;
+}
+.search-bar.data-v-ea20e64d {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  padding: 24rpx 30rpx;
+  border-radius: 24rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 4rpx 15rpx rgba(108, 92, 231, 0.05);
+}
+.search-input.data-v-ea20e64d {
+  flex: 1;
+  font-size: 28rpx;
+  color: #2d3436;
+}
+.search-icon.data-v-ea20e64d {
+  padding: 10rpx;
+  color: #6c5ce7;
+}
+.tabs.data-v-ea20e64d {
+  display: flex;
+  background-color: #fff;
+  border-radius: 20rpx;
+  margin-bottom: 30rpx;
+  padding: 8rpx;
+  box-shadow: 0 4rpx 15rpx rgba(108, 92, 231, 0.05);
+}
+.tab-item.data-v-ea20e64d {
+  flex: 1;
+  text-align: center;
+  padding: 18rpx 0;
+  font-size: 28rpx;
+  color: #636e72;
+  border-radius: 16rpx;
+  transition: all 0.3s ease;
+}
+.tab-item.active.data-v-ea20e64d {
+  background: linear-gradient(135deg, #a29bfe, #6c5ce7);
+  color: #fff;
+  font-weight: bold;
+  box-shadow: 0 4rpx 12rpx rgba(108, 92, 231, 0.3);
+}
+.list-container.data-v-ea20e64d {
+  height: calc(100vh - 220rpx);
+}
+.guest-card.data-v-ea20e64d {
+  background-color: #fff;
+  border-radius: 28rpx;
+  padding: 30rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 8rpx 20rpx rgba(108, 92, 231, 0.08);
+  border: 1rpx solid rgba(108, 92, 231, 0.05);
+}
+.card-header.data-v-ea20e64d {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24rpx;
+  border-bottom: 2rpx solid #f0f2f9;
+  padding-bottom: 16rpx;
+  align-items: center;
+}
+.guest-name.data-v-ea20e64d {
+  font-size: 34rpx;
+  font-weight: bold;
+  color: #2d3436;
+}
+.room-no.data-v-ea20e64d {
+  font-size: 28rpx;
+  color: #6c5ce7;
+  font-weight: 500;
+}
+.info-row.data-v-ea20e64d {
+  display: flex;
+  margin-bottom: 12rpx;
+  font-size: 26rpx;
+  align-items: center;
+}
+.label.data-v-ea20e64d {
+  color: #636e72;
+  width: 150rpx;
+}
+.value.data-v-ea20e64d {
+  color: #2d3436;
+  font-weight: 500;
+}
+.price.data-v-ea20e64d {
+  color: #6c5ce7;
+  font-size: 30rpx;
+  font-weight: bold;
+}
+.card-footer.data-v-ea20e64d {
+  margin-top: 24rpx;
+  display: flex;
+  justify-content: flex-end;
+}
+.btn-checkout.data-v-ea20e64d {
+  background: linear-gradient(135deg, #a29bfe, #6c5ce7);
+  color: #fff;
+  border: none;
+  border-radius: 100rpx;
+  padding: 0 30rpx;
+  height: 60rpx;
+  line-height: 60rpx;
+  font-size: 24rpx;
+  box-shadow: 0 4rpx 10rpx rgba(108, 92, 231, 0.2);
+}
+
+/* Modal styles */
+.modal.data-v-ea20e64d {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  -webkit-backdrop-filter: blur(4rpx);
+          backdrop-filter: blur(4rpx);
+}
+.modal-content.data-v-ea20e64d {
+  background-color: #fff;
+  width: 85%;
+  border-radius: 32rpx;
+  overflow: hidden;
+  animation: modalFadeIn-ea20e64d 0.3s ease;
+}
+@keyframes modalFadeIn-ea20e64d {
+from { opacity: 0; transform: scale(0.9);
+}
+to { opacity: 1; transform: scale(1);
+}
+}
+.modal-header.data-v-ea20e64d {
+  padding: 30rpx 40rpx;
+  background: linear-gradient(135deg, #a29bfe, #6c5ce7);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.modal-title.data-v-ea20e64d {
+  font-size: 32rpx;
+  font-weight: bold;
+}
+.modal-close.data-v-ea20e64d {
+  font-size: 44rpx;
+  opacity: 0.8;
+}
+.modal-body.data-v-ea20e64d {
+  padding: 40rpx;
+}
+.detail-item.data-v-ea20e64d {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24rpx;
+  font-size: 28rpx;
+}
+.detail-label.data-v-ea20e64d {
+  color: #636e72;
+}
+.detail-value.data-v-ea20e64d {
+  color: #2d3436;
+  font-weight: 500;
+}
+.detail-divider.data-v-ea20e64d {
+  height: 2rpx;
+  background-color: #f0f2f9;
+  margin: 30rpx 0;
+}
+.highlight .detail-value.data-v-ea20e64d {
+  font-size: 36rpx;
+}
+.detail-tips.data-v-ea20e64d {
+  font-size: 22rpx;
+  color: #a29bfe;
+  margin-top: 30rpx;
+  text-align: center;
+}
+.fab.data-v-ea20e64d {
+  position: fixed;
+  right: 50rpx;
+  bottom: 50rpx;
+  width: 110rpx;
+  height: 110rpx;
+  background: linear-gradient(135deg, #a29bfe, #6c5ce7);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10rpx 25rpx rgba(108, 92, 231, 0.4);
+}
+.fab-icon.data-v-ea20e64d {
+  color: #fff;
+  font-size: 64rpx;
+  font-weight: 300;
+}
