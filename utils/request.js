@@ -13,9 +13,19 @@ const request = (options) => {
         if (res.statusCode >= 200 && res.statusCode < 300) {
           resolve(res.data);
         } else {
+          let errorMsg = '请求失败';
+          if (res.data && res.data.detail) {
+            if (Array.isArray(res.data.detail)) {
+              // 处理 FastAPI 验证错误数组
+              errorMsg = res.data.detail.map(err => err.msg).join(', ');
+            } else {
+              errorMsg = res.data.detail;
+            }
+          }
           uni.showToast({
-            title: res.data.detail || '请求失败',
-            icon: 'none'
+            title: errorMsg,
+            icon: 'none',
+            duration: 2000
           });
           reject(res);
         }

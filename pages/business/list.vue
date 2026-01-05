@@ -95,7 +95,7 @@
 </template>
 
 <script setup>
-import { ref, onMounted, computed } from 'vue';
+import { ref, onMounted, computed, onUnmounted } from 'vue';
 import request from '@/utils/request';
 
 const guests = ref([]);
@@ -172,6 +172,8 @@ const handleCheckout = (guest) => {
             method: 'POST'
           });
           uni.showToast({ title: '退房成功' });
+          // 发送全局刷新事件
+          uni.$emit('refreshStats');
           fetchGuests();
         } catch (e) {
           console.error(e);
@@ -187,6 +189,12 @@ const goToCheckin = () => {
 
 onMounted(() => {
   fetchGuests();
+  // 监听可能来自其他页面的刷新请求
+  uni.$on('refreshStats', fetchGuests);
+});
+
+onUnmounted(() => {
+  uni.$off('refreshStats', fetchGuests);
 });
 </script>
 

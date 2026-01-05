@@ -114,6 +114,22 @@ const handleSubmit = async () => {
     return;
   }
 
+  // 身份证格式验证 (18位)
+  const idCardReg = /^\d{17}[\dXx]$/;
+  if (!idCardReg.test(form.value.idCard)) {
+    uni.showToast({ title: '身份证格式错误', icon: 'none' });
+    return;
+  }
+
+  // 手机号格式验证 (11位)
+  if (form.value.phoneNum) {
+    const phoneReg = /^1[3-9]\d{9}$/;
+    if (!phoneReg.test(form.value.phoneNum)) {
+      uni.showToast({ title: '手机号格式错误', icon: 'none' });
+      return;
+    }
+  }
+
   // 整理数据，确保类型正确
   const submitData = {
     ...form.value,
@@ -130,11 +146,15 @@ const handleSubmit = async () => {
       data: submitData
     });
     uni.showToast({ title: '办理成功' });
+    
+    // 发送全局刷新事件，通知首页等更新数据
+    uni.$emit('refreshStats');
+    
     setTimeout(() => {
       uni.navigateBack();
     }, 1500);
   } catch (e) {
-    console.error(e);
+    console.error('办理入住失败:', e);
   }
 };
 

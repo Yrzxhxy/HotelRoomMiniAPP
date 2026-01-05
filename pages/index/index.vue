@@ -52,10 +52,12 @@
 
 <script setup>
 import {
-	ref
+	ref,
+	onUnmounted
 } from 'vue';
 import {
-	onShow
+	onShow,
+	onLoad
 } from '@dcloudio/uni-app';
 
 import request from '@/utils/request';
@@ -91,9 +93,21 @@ const navigateTo = (url) => {
 	});
 };
 
+onLoad(() => {
+	// 监听全局刷新事件
+	uni.$on('refreshStats', () => {
+		console.log('收到刷新指令，更新概览数据');
+		fetchStats();
+	});
+});
+
 onShow(() => {
-	console.log('index onShow');
 	fetchStats();
+});
+
+onUnmounted(() => {
+	// 移除监听
+	uni.$off('refreshStats');
 });
 </script>
 

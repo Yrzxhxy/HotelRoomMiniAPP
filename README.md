@@ -36,6 +36,18 @@ miniApp/
 └── manifest.json     # 项目配置 (AppID 等)
 ```
 
+## 界面预览
+
+> 提示：请在 `miniApp/` 下创建 `screenshots/` 目录并放入对应图片。
+
+| 首页概览 | 数据统计 | 客房管理 |
+| :---: | :---: | :---: |
+| ![首页](screenshots/home.png) | ![统计](screenshots/stats.png) | ![客房](screenshots/rooms.png) |
+
+| 办理入住 | 费用结算 | 宾客列表 |
+| :---: | :---: | :---: |
+| ![入住](screenshots/checkin.png) | ![结算](screenshots/checkout.png) | ![宾客](screenshots/guests.png) |
+
 ## 运行与部署
 
 1.  使用 [HBuilderX](https://www.dcloud.io/hbuilderx.html) 打开 `miniApp` 目录。
